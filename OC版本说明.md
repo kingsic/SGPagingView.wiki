@@ -16,10 +16,7 @@ SGPageContentCollectionView（内部由 UICollectionView 实现）
 
 ## Installation
 * 1、CocoaPods 导入 Objective-C 版本，pod 'SGPagingView', '~> 1.7.2'
-* 2、CocoaPods 导入 Swift 版本，并桥接文件（[桥接相关参考资料](https://www.jianshu.com/p/4cccac6cea19)），具体步骤如下：
-    * 创建桥接头文件
-    * 在桥接头文件中导入@import SGPagingView
-    * 在需要使用到 SGPagingView 的类中，导入桥接文件即可
+* 2、下载 [1.7.2](https://github.com/kingsic/SGPagingView/releases/tag/1.7.2) 版本并拖拽 “SGPagingView” 文件夹到工程中
 
 
 ## 代码介绍
