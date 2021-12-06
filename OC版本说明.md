@@ -22,16 +22,16 @@ SGPageContentCollectionView（内部由 UICollectionView 实现）
 ## 代码介绍
 * 初始化方法
 ``` 
-    /// pageTitleViewConfigure
-    SGPageTitleViewConfigure *configure = [SGPageTitleViewConfigure pageTitleViewConfigure];
-    /// pageTitleView
-    SGPageTitleView *pageTitleView = [SGPageTitleView pageTitleViewWithFrame:frame delegate:self titleNames:titleNames configure:configure];
-    [self.view addSubview:pageTitleView];
+/// pageTitleViewConfigure
+SGPageTitleViewConfigure *configure = [SGPageTitleViewConfigure pageTitleViewConfigure];
+/// pageTitleView
+SGPageTitleView *pageTitleView = [SGPageTitleView pageTitleViewWithFrame:frame delegate:self titleNames:titleNames configure:configure];
+[self.view addSubview:pageTitleView];
     
-    /// pageContent
-    SGPageContentScrollView *pageContentScrollView = [[SGPageContentScrollView alloc] initWithFrame:frame parentVC:self childVCs:childVCs];
-    pageContentScrollView.delegatePageContentScrollView = self;
-    [self.view addSubview:pageContentScrollView];
+/// pageContent
+SGPageContentScrollView *pageContentScrollView = [[SGPageContentScrollView alloc] initWithFrame:frame parentVC:self childVCs:childVCs];
+pageContentScrollView.delegatePageContentScrollView = self;
+[self.view addSubview:pageContentScrollView];
 ```
 
 * 滚动内容视图的代理方法
