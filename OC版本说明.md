@@ -1,6 +1,6 @@
 ## 前言
 * 从2.0.0版本起，Swift 语言将代替之前的 Objective-C 语言
-* Objective-C 语言最后的版本是：[1.7.2](https://github.com/kingsic/SGPagingView/releases/tag/1.7.2)，且不在维护
+* Objective-C 语言最后的版本号是：[1.7.2](https://github.com/kingsic/SGPagingView/releases/tag/1.7.2)，且不在给予维护
 
 ## 结构图
 ``` 
